@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-01T14:34:21.043936+00:00",
+  "last_run": "2026-12-02T20:20:40.424164+00:00",
   "seen": {
     "Free Sauce - videos and articles": [
       "1d43e96d-30ee-4e5d-8140-b2c38f9c989e",
@@ -81,6 +81,7 @@
       "aion-labs/aion-3.0-mini-20260707",
       "aion-labs/aion-3.5-20260923",
       "aion-labs/aion-3.5-mini-20260923",
+      "amazon/ergo-1.0-20261201",
       "anthropic/claude-4.8-opus-fast-20260528",
       "anthropic/claude-5-fable-20260609",
       "anthropic/claude-fable-5.1-20260831",
@@ -263,6 +264,7 @@
       "z-ai/glm-5.3-flashx-20260918",
       "z-ai/glm-5.3-flashx-legal-20261102",
       "z-ai/glm-5.3-prime-20260921",
+      "z-ai/glm-5.4-20261202",
       "~anthropic/claude-fable-latest",
       "~deepseek/deepseek-flash-latest",
       "~deepseek/deepseek-pro-latest",
