@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-11T13:53:04.013663+00:00",
+  "last_run": "2026-12-12T13:51:04.770467+00:00",
   "seen": {
     "Free Sauce - videos and articles": [
       "1d43e96d-30ee-4e5d-8140-b2c38f9c989e",
@@ -196,6 +196,7 @@
       "openai/gpt-6.2-astra-pro-20261117",
       "openai/gpt-6.2-sol-20261117",
       "openai/gpt-6.2-sol-pro-20261117",
+      "openai/gpt-6.3-astra-20261211",
       "openrouter/auto",
       "openrouter/auto-beta",
       "openrouter/auto-code",
