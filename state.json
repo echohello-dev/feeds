@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-18T04:08:38.538824+00:00",
+  "last_run": "2026-12-19T04:02:48.184764+00:00",
   "seen": {
     "Free Sauce - videos and articles": [
       "1d43e96d-30ee-4e5d-8140-b2c38f9c989e",
@@ -121,6 +121,7 @@
       "google/gemini-4-carbon-20261110",
       "google/gemini-4-hydrogen-20261112",
       "google/gemini-4-neon-20261118",
+      "google/gemini-helium-20261218",
       "google/gemini-nano-banana-2.1-20261006",
       "google/gemini-nano-banana-3-20261208",
       "google/gemini-omni-1.1-flash-20260911",
@@ -172,6 +173,7 @@
       "moonshotai/kimi-k3-20260715",
       "moonshotai/kimi-k3.1-pro-20261023",
       "motif-technologies/motif-3",
+      "nex-agi/nex-ic-20261217",
       "nex-agi/nex-n2-mini",
       "nex-agi/nex-n2-pro",
       "nex-agi/nex-n2.5-mini-20260908",
@@ -286,6 +288,7 @@
       "~deepseek/deepseek-pro-latest",
       "~deepseek/deepseek-v4-flash-latest",
       "~google/gemini-carbon-latest",
+      "~google/gemini-helium-latest",
       "~google/gemini-hydrogen-latest",
       "~google/gemini-neon-latest",
       "~moonshotai/kimi-pro-latest",
